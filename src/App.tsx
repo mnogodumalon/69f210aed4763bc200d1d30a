@@ -6,7 +6,6 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorBusProvider } from '@/components/ErrorBus';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import RestaurantsPage from '@/pages/RestaurantsPage';
 import GerichtePage from '@/pages/GerichtePage';
@@ -19,6 +18,8 @@ import PublicFormEinzelbestellungen from '@/pages/public/PublicForm_Einzelbestel
 // <public:imports>
 // </public:imports>
 // <custom:imports>
+const BestellrundeStartenPage = lazy(() => import('@/pages/intents/BestellrundeStartenPage'));
+const BestellungAbschliessenPage = lazy(() => import('@/pages/intents/BestellungAbschliessenPage'));
 // </custom:imports>
 
 export default function App() {
@@ -35,13 +36,15 @@ export default function App() {
               {/* <public:routes> */}
               {/* </public:routes> */}
               <Route element={<Layout />}>
-                <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+                <Route index element={<DashboardOverview />} />
                 <Route path="restaurants" element={<RestaurantsPage />} />
                 <Route path="gerichte" element={<GerichtePage />} />
                 <Route path="bestellrunden" element={<BestellrundenPage />} />
                 <Route path="einzelbestellungen" element={<EinzelbestellungenPage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/bestellrunde-starten" element={<Suspense fallback={null}><BestellrundeStartenPage /></Suspense>} />
+                <Route path="intents/bestellung-abschliessen" element={<Suspense fallback={null}><BestellungAbschliessenPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>
