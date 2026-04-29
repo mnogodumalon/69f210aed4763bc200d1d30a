@@ -1,0 +1,8 @@
+- Restaurants (restaurants): restaurant_name[string/text], cuisine_type[lookup/select], phone[string/tel], website[string/url], delivery_time[string/text], minimum_order[number], delivery_cost[number], notes[string/textarea]
+- Gerichte (gerichte): restaurant[applookup/select], dish_name[string/text], description[string/textarea], category[lookup/select], price[number], vegetarian[bool], vegan[bool], allergens[string/text]
+  → restaurant links to app_id 69f2101abf324885c42e987f
+- Bestellrunden (bestellrunden): round_name[string/text], restaurant[applookup/select], organizer_firstname[string/text], organizer_lastname[string/text], organizer_email[string/email], deadline[date/datetimeminute], delivery_datetime[date/datetimeminute], delivery_address_street[string/text], delivery_address_housenumber[string/text], delivery_address_postalcode[string/text], delivery_address_city[string/text], notes[string/textarea]
+  → restaurant links to app_id 69f2101abf324885c42e987f
+- Einzelbestellungen (einzelbestellungen): order_round[applookup/select], participant_firstname[string/text], participant_lastname[string/text], participant_email[string/email], dish[applookup/select]
+  → order_round links to app_id 69f2104ab9ec29b4fddc389d
+  → dish links to app_id 69f21049513926025f2ef8be

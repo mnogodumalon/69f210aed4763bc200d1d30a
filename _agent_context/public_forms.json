@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "restaurants",
+      "app_id": "69f2101abf324885c42e987f",
+      "path": "/rest/apps/69f2101abf324885c42e987f/records",
+      "allowed_fields": [
+        "restaurant_name",
+        "cuisine_type",
+        "phone",
+        "website",
+        "delivery_time",
+        "minimum_order",
+        "delivery_cost",
+        "notes"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Restaurants — Formular"
+    },
+    {
+      "entity": "gerichte",
+      "app_id": "69f21049513926025f2ef8be",
+      "path": "/rest/apps/69f21049513926025f2ef8be/records",
+      "allowed_fields": [
+        "dish_name",
+        "description",
+        "category",
+        "price",
+        "vegetarian",
+        "vegan",
+        "allergens"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Gerichte — Formular"
+    },
+    {
+      "entity": "bestellrunden",
+      "app_id": "69f2104ab9ec29b4fddc389d",
+      "path": "/rest/apps/69f2104ab9ec29b4fddc389d/records",
+      "allowed_fields": [
+        "round_name",
+        "organizer_firstname",
+        "organizer_lastname",
+        "organizer_email",
+        "deadline",
+        "delivery_datetime",
+        "delivery_address_street",
+        "delivery_address_housenumber",
+        "delivery_address_postalcode",
+        "delivery_address_city",
+        "notes"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Bestellrunden — Formular"
+    },
+    {
+      "entity": "einzelbestellungen",
+      "app_id": "69f2104b4afe884ba393f844",
+      "path": "/rest/apps/69f2104b4afe884ba393f844/records",
+      "allowed_fields": [
+        "participant_firstname",
+        "participant_lastname",
+        "participant_email"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Einzelbestellungen — Formular"
+    }
+  ]
+}
